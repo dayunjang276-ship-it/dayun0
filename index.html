@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🐻 귀여운 흰곰画廊</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700;900&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Noto Sans KR', 'Segoe UI', sans-serif;
+      background: #fff5f5;
+      color: #5a3e3e;
+      min-height: 100vh;
+    }
+    header {
+      text-align: center;
+      padding: 3rem 2rem 2rem;
+      background: linear-gradient(135deg, #ffe0e0, #fff0e6, #e6f7ff);
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '🌸';
+      position: absolute;
+      top: 10px;
+      left: 20%;
+      font-size: 2rem;
+      opacity: 0.4;
+      animation: float 4s ease-in-out infinite;
+    }
+    header::after {
+      content: '✨';
+      position: absolute;
+      top: 15px;
+      right: 20%;
+      font-size: 2rem;
+      opacity: 0.4;
+      animation: float 4s ease-in-out infinite 1s;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(10deg); }
+    }
+    header h1 {
+      font-size: 3rem;
+      font-weight: 900;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4, #a18cd1);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 0.05em;
+      position: relative;
+      display: inline-block;
+    }
+    header h1::after {
+      content: '🧸';
+      font-size: 2rem;
+      -webkit-text-fill-color: initial;
+      margin-left: 0.3rem;
+    }
+    header p {
+      color: #b88a8a;
+      margin-top: 0.5rem;
+      font-size: 1.2rem;
+      font-weight: 300;
+    }
+    header .deco {
+      font-size: 1.5rem;
+      margin-top: 0.5rem;
+      opacity: 0.6;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 1.8rem;
+      padding: 2.5rem 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .gallery-item {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 4px 20px rgba(255, 154, 158, 0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      aspect-ratio: 4 / 3;
+      border: 3px solid #fff;
+    }
+    .gallery-item:hover {
+      transform: scale(1.03) rotate(-1deg);
+      box-shadow: 0 12px 40px rgba(255, 154, 158, 0.4);
+    }
+    .gallery-item:nth-child(even):hover {
+      transform: scale(1.03) rotate(1deg);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .gallery-item .caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 1.2rem 1rem;
+      background: linear-gradient(transparent, rgba(255, 154, 158, 0.9));
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.2);
+      transform: translateY(100%);
+      transition: transform 0.3s ease;
+    }
+    .gallery-item:hover .caption {
+      transform: translateY(0);
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #d4b0b0;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 640px) {
+      header h1 { font-size: 2rem; }
+      .gallery { grid-template-columns: 1fr; padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>White Bear</h1>
+    <p>Getting Fur Trimmed ✂️</p>
+    <div class="deco">💕  귀여운 곰돌이 미용 시간  ✂️</div>
+  </header>
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="White_bear_getting_fur_trimmed_202606201019 (1).jpeg" alt="White bear 1">
+      <div class="caption">🐻 미용 중~</div>
+    </div>
+    <div class="gallery-item">
+      <img src="White_bear_getting_fur_trimmed_202606201019 (2).jpeg" alt="White bear 2">
+      <div class="caption">🧸 폭신폭신</div>
+    </div>
+    <div class="gallery-item">
+      <img src="White_bear_getting_fur_trimmed_202606201019.jpeg" alt="White bear 3">
+      <div class="caption">✨ 단정해졌어!</div>
+    </div>
+    <div class="gallery-item">
+      <img src="White_bear_getting_fur_trimmed_202606201020.jpeg" alt="White bear 4">
+      <div class="caption">🌸 너무 사랑스러워</div>
+    </div>
+  </div>
+  <footer>Made with 💖 for the cutest white bear</footer>
+</body>
+</html>
